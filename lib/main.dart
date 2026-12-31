@@ -15,6 +15,9 @@ import 'package:newsappjs/core/theme/dashboard_theme.dart';
 import 'app/app.dart';
 import 'core/config/app_env.dart';
 
+/// Web builds open the admin dashboard unless `--dart-define=WEB_APP=news` is set.
+const _webOpensNewsApp = String.fromEnvironment('WEB_APP') == 'news';
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
@@ -48,7 +51,7 @@ Future<void> main() async {
     debugPrint('App settings loading failed: $error');
   }
 
-  if (kIsWeb) {
+  if (kIsWeb && !_webOpensNewsApp) {
     runApp(const DashboardApp());
   } else {
     runApp(const NewsApp());

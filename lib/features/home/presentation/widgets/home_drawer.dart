@@ -195,7 +195,7 @@ class _HomeDrawerState extends State<HomeDrawer> {
                   IconButton(
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
-                    icon: const Icon(
+                    icon: const FaIcon(
                       FontAwesomeIcons.youtube,
                       color: Colors.red,
                       size: 16,
@@ -206,7 +206,7 @@ class _HomeDrawerState extends State<HomeDrawer> {
                   IconButton(
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
-                    icon: const Icon(
+                    icon: const FaIcon(
                       FontAwesomeIcons.instagram,
                       color: Colors.purple,
                       size: 16,
@@ -217,7 +217,7 @@ class _HomeDrawerState extends State<HomeDrawer> {
                   IconButton(
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
-                    icon: const Icon(
+                    icon: const FaIcon(
                       FontAwesomeIcons.telegram,
                       color: Colors.blue,
                       size: 16,
@@ -228,7 +228,7 @@ class _HomeDrawerState extends State<HomeDrawer> {
                   IconButton(
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
-                    icon: const Icon(
+                    icon: const FaIcon(
                       FontAwesomeIcons.xTwitter,
                       color: Colors.black87,
                       size: 16,
@@ -239,7 +239,7 @@ class _HomeDrawerState extends State<HomeDrawer> {
                   IconButton(
                     padding: EdgeInsets.zero,
                     constraints: const BoxConstraints(minWidth: 28, minHeight: 28),
-                    icon: const Icon(
+                    icon: const FaIcon(
                       FontAwesomeIcons.facebookF,
                       color: Colors.blueAccent,
                       size: 16,

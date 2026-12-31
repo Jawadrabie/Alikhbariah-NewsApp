@@ -1,5 +1,4 @@
-import 'dart:io';
-
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter_android/webview_flutter_android.dart';
@@ -68,7 +67,10 @@ class InAppVideoController extends ChangeNotifier {
     return cleaned;
   }
 
-  bool get _supportsLandscapeFullscreen => Platform.isAndroid || Platform.isIOS;
+  bool get _supportsLandscapeFullscreen =>
+      !kIsWeb &&
+      (defaultTargetPlatform == TargetPlatform.android ||
+          defaultTargetPlatform == TargetPlatform.iOS);
 
   void _enterLandscapeFullscreen() {
     if (!_supportsLandscapeFullscreen) return;
@@ -169,7 +171,9 @@ class InAppVideoController extends ChangeNotifier {
             ),
           );
 
-    if (Platform.isAndroid && controller.platform is AndroidWebViewController) {
+    if (!kIsWeb &&
+        defaultTargetPlatform == TargetPlatform.android &&
+        controller.platform is AndroidWebViewController) {
       final androidController = controller.platform as AndroidWebViewController;
       AndroidWebViewController.enableDebugging(false);
       androidController.setMediaPlaybackRequiresUserGesture(false);

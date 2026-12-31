@@ -9,7 +9,6 @@ class ChannelInfoScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = context.l10n;
     final theme = Theme.of(context);
-    final primary = theme.colorScheme.primary;
 
     return Scaffold(
       appBar: AppBar(title: Text(l10n.channelSectionTitle)),

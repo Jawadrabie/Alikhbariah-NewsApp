@@ -141,7 +141,7 @@ class CustomSwitchTile extends StatelessWidget {
             horizontal: 16,
             vertical: 8,
           ),
-          activeColor: Theme.of(context).colorScheme.primary,
+          activeThumbColor: Theme.of(context).colorScheme.primary,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(10),
           ),

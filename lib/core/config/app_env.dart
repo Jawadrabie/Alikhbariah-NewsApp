@@ -1,3 +1,4 @@
+/// The defaults are publishable values: access is controlled by Row Level Security.
 class AppEnv {
   static const String supabaseUrl = String.fromEnvironment(
     'SUPABASE_URL',

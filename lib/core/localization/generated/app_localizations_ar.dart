@@ -123,7 +123,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get defaultLiveTitle => 'البث المباشر - الإخبارية السورية';
 
   @override
-  String get defaultLiveMessage => 'يتم بث القناة الإخبارية السورية على مدار 24 ساعة.';
+  String get defaultLiveMessage =>
+      'يتم بث القناة الإخبارية السورية على مدار 24 ساعة.';
 
   @override
   String failedLoadVideos(Object error) {
@@ -278,7 +279,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get userReports => 'تقارير المستخدمين';
 
   @override
-  String get userReportsDrawerSubtitle => 'إرسال بلاغ أو معلومة تصل مباشرة إلى الداشبورد';
+  String get userReportsDrawerSubtitle =>
+      'إرسال بلاغ أو معلومة تصل مباشرة إلى الداشبورد';
 
   @override
   String get channelSectionTitle => 'عن القناة';
@@ -287,7 +289,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get aboutUs => 'من نحن';
 
   @override
-  String get aboutUsDescription => 'الموقع الإلكتروني لقناة الإخبارية السورية، وهي القناة الرسمية للجمهورية العربية السورية، ويهدف الموقع إلى تقديم تغطية إعلامية مهنية ومتوازنة، تعكس توجهات الدولة في بناء سوريا الحديثة، ويتناول مختلف قضايا السياسة والاقتصاد والأخبار المحلية، بالإضافة إلى أهم الأخبار العربية والدولية.';
+  String get aboutUsDescription =>
+      'الموقع الإلكتروني لقناة الإخبارية السورية، وهي القناة الرسمية للجمهورية العربية السورية، ويهدف الموقع إلى تقديم تغطية إعلامية مهنية ومتوازنة، تعكس توجهات الدولة في بناء سوريا الحديثة، ويتناول مختلف قضايا السياسة والاقتصاد والأخبار المحلية، بالإضافة إلى أهم الأخبار العربية والدولية.';
 
   @override
   String get channelFrequencies => 'ترددات القناة';
@@ -350,5 +353,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get reportAttachmentUploadFailed => 'تعذر رفع المرفق';
 
   @override
-  String get reportAttachmentTooLarge => 'حجم المرفق كبير جداً (الحد الأقصى 8MB)';
+  String get reportAttachmentTooLarge =>
+      'حجم المرفق كبير جداً (الحد الأقصى 8MB)';
 }

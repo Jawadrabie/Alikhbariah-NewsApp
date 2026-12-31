@@ -123,7 +123,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get defaultLiveTitle => 'Live Stream - Syrian News';
 
   @override
-  String get defaultLiveMessage => 'The Syrian News channel is broadcast live 24 hours a day.';
+  String get defaultLiveMessage =>
+      'The Syrian News channel is broadcast live 24 hours a day.';
 
   @override
   String failedLoadVideos(Object error) {
@@ -266,7 +267,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get userReports => 'User Reports';
 
   @override
-  String get userReportsDrawerSubtitle => 'Send a report that appears directly in the dashboard';
+  String get userReportsDrawerSubtitle =>
+      'Send a report that appears directly in the dashboard';
 
   @override
   String get channelSectionTitle => 'About Channel';
@@ -275,7 +277,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get aboutUs => 'About Us';
 
   @override
-  String get aboutUsDescription => 'The official website of the Syrian News channel of the Syrian Arab Republic. The platform provides professional and balanced media coverage that reflects the state\'s direction toward building a modern Syria, covering politics, economy, local news, and key Arab and international headlines.';
+  String get aboutUsDescription =>
+      'The official website of the Syrian News channel of the Syrian Arab Republic. The platform provides professional and balanced media coverage that reflects the state\'s direction toward building a modern Syria, covering politics, economy, local news, and key Arab and international headlines.';
 
   @override
   String get channelFrequencies => 'Channel Frequencies';
@@ -332,7 +335,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reportAttachmentUploaded => 'Attachment uploaded successfully';
 
   @override
-  String get reportAttachmentReady => 'Image attached and will be sent with your report';
+  String get reportAttachmentReady =>
+      'Image attached and will be sent with your report';
 
   @override
   String get reportAttachmentUploadFailed => 'Failed to upload attachment';
